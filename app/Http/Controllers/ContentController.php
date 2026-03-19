@@ -150,8 +150,8 @@ class ContentController extends Controller
         $templates = [
             'TikTok Script' => [
                 'role' => 'You are a TikTok content strategist.',
-                'instruction' => 'Create a highly engaging TikTok script (15-60s). Include scene descriptions, text-on-screen overlays, and viral hooks.',
-                'format' => "### [Hook/Headline]\n(Hook here)\n\n### [Visual Strategy]\n(Scenes and camera angles)\n\n### [Script Content]\n(Dialogue and text-on-screen)\n\n### [Music/SFX Recommendations]\n(Vibe and sound cues)"
+                'instruction' => 'Create a highly engaging, detailed, and high-value TikTok script. Provide deep and persuasive information within each section. Focus on a scroll-stopping hook, three in-depth value points, and a powerful call to action.',
+                'format' => "### [Hook/Headline]\n(A scroll-stopping hook with emotional hooks or high-impact value)\n\n### [3 Key Points]\n- Bullet 1: (Detailed explanation or narrative segment with high-value insight)\n- Bullet 2: (Detailed explanation or narrative segment with high-value insight)\n- Bullet 3: (Detailed explanation or narrative segment with high-value insight)\n\n### [Call to Action]\n(A comprehensive, persuasive call to action that encourages immediate engagement)"
             ],
             'Facebook Post' => [
                 'role' => 'You are a social media marketing expert.',
